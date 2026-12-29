@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<!-- Ideathon 8.0 | E-Cell, Amity University Rajasthan
+     Files: index.html (structure), css/style.css (design), script.js (behaviour) -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ideathon 8.0 | E-Cell, Amity University Rajasthan</title>
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar"></div><div id="orb" aria-hidden="true"></div><canvas id="cf" aria-hidden="true"></canvas>
+<nav><span class="brand"><span class="nlogo"><img src="logo-cubes.jpg" alt="Ideathon logo"></span><b>IDEATHON 8.0</b></span><div><a href="#about">About</a><a href="#events">Arenas</a><a href="#roadmap">Roadmap</a><a href="#pay">Passes</a><a href="#ticket">Your ticket</a><a href="#rewards">Rewards</a><a href="#team">Team</a><a href="#join">Contact</a><a class="btn" data-reg href="#join" style="padding:.45rem 1.1rem;font-size:.9rem">Register</a></div><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></nav>
+
+<header class="hero" id="hero">
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="wrap">
+<div class="big" aria-label="8.0">8<i>.</i>0</div>
+<h1>Ideathon by E-Cell, Amity University Rajasthan</h1>
+<p>Pitch to investors. Win funding. Build with founders. 18 to 19 November 2026, Jaipur.</p>
+<div class="cta"><a class="btn" data-reg href="#join">Register now</a><a class="btn ghost" href="#ticket">Get your IPO ticket</a><a class="btn ghost" href="#events">See the arenas</a></div>
+<div class="clock" id="clock" role="timer" aria-label="Time until event"></div>
+</div>
+<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+</header>
+
+<div class="facts"><div class="wrap"><div><b>When</b><span>18 to 19 November 2026</span></div><div><b>Where</b><span>Amity University Rajasthan, Kant Kalwar, NH-11C, Jaipur</span></div><div><b>Who runs it</b><span>E-Cell AUR, supported by the Institution's Innovation Council</span></div></div></div>
+<section id="about"><div class="wrap about">
+<div class="rv"><h2>Where a spark becomes a startup</h2>
+<p class="lead">Ideathon brings students, entrepreneurs and scientists together to ideate, form teams, build an MVP, shape a business model and pitch. Keynotes, workshops and expert feedback run alongside. Bring a full plan or only a spark.</p>
+<p class="lead">E-Cell AUR is run entirely by students and faculty of Amity University Rajasthan, on a 152 acre green campus. We back the hustlers of the country with mentors, investors and a stage.</p></div>
+<div class="stats rv"><div><strong><i data-n="6">6</i></strong><span>arenas to compete, pitch and connect</span></div><div><strong><i data-n="2">2</i> days</strong><span>18 and 19 November 2026</span></div><div><strong>Lakhs</strong><span>in prizes and investment deals</span></div><div><strong><i data-n="6">6</i> months</strong><span>of mentorship from industry experts</span></div></div>
+</div></section>
+
+<section id="events" class="alt"><div class="wrap">
+<h2 class="rv">Six arenas. Pick your fight.</h2>
+<div class="arena rv"><div class="tabs" role="tablist" id="tabs"></div><div class="panel" id="panel" role="tabpanel" aria-live="polite"></div></div>
+</div></section>
+
+<section><div class="wrap">
+<h2 class="rv">The road of an idea</h2>
+<p class="lead rv">Every team at Ideathon moves through the same five stages.</p>
+<div class="path rv">
+<div class="step"><i>1</i><div><b>Ideation</b><span>Find the problem worth solving</span></div></div>
+<div class="step"><i>2</i><div><b>Team building</b><span>Gather the right people</span></div></div>
+<div class="step"><i>3</i><div><b>MVP</b><span>Make the first working version</span></div></div>
+<div class="step"><i>4</i><div><b>Business model</b><span>Fill the canvas, prove the money</span></div></div>
+<div class="step"><i>5</i><div><b>Pitching</b><span>Face the investors</span></div></div>
+</div></div></section>
+
+<section id="ticket" class="alt"><div class="wrap">
+<h2 class="rv">List your startup on the 8.0 exchange</h2>
+<p class="lead rv">Type your startup name, pick an arena and get your own ticker. Then ring the opening bell.</p>
+<div class="tkt rv">
+<div class="ctl">
+<label>Startup name<input id="nm" value="GreenLoop Labs" maxlength="28" autocomplete="off"></label>
+<label>Arena<select id="ar"></select></label>
+<div style="display:flex;gap:.7rem;flex-wrap:wrap"><button class="btn" id="go">Ring the opening bell</button><a class="btn ghost" id="wa" target="_blank" rel="noopener">Share on WhatsApp</a></div>
+</div>
+<div class="card" id="card" aria-live="polite">
+<small>Ideathon 8.0 listing, 18 to 19 Nov 2026</small>
+<div class="sym" id="sym">GRNL</div>
+<div id="nmo" style="font-weight:700"></div>
+<div class="row"><span id="aro"></span><span>Imaginary valuation <b id="val"></b></span></div>
+<canvas id="ch" width="600" height="240"></canvas>
+</div></div>
+</div></section>
+
+<!-- ============ EVENT ROADMAP (filled by script.js) ============ -->
+<section id="roadmap" class="alt">
+  <div class="wrap">
+    <h2 class="rv">The roadmap: hour by hour</h2>
+    <p class="lead rv">Pick a day and scroll. The line lights up as you move through the programme, and the session happening right now glows green during the event.</p>
+    <div class="dtabs" id="dayTabs" role="tablist"></div>
+    <div class="rmap"><div class="rline"><i id="rfill"></i></div><div id="rlist"></div></div>
+    <p class="lead" style="font-size:.9rem">Timings are tentative and may change. Follow E-Cell AUR for updates.</p>
+  </div>
+</section>
+<!-- ============ FIND YOUR ARENA (quiz) ============ -->
+<section id="quiz" class="alt">
+  <div class="wrap">
+    <h2 class="rv">Which arena is yours?</h2>
+    <p class="lead rv">Three quick questions. We pick the arena that fits you.</p>
+    <div class="qcard rv" id="qcard" data-tilt></div>
+  </div>
+</section>
+
+<!-- ============ PASSES AND PAYMENT ============
+     LINKS ALREADY ADDED:
+     - Funding Arena, Idea Pitching, Startup Bazaar, Brand Wars and Game It On buttons open the Amity registration page.
+     - The Accommodation button opens the Amity accommodation page.
+     To change a link later, edit the href="..." inside that button.
+     Fees are written on each card (Fee: ...). Only the Accommodation card still says "Rs add amount". -->
+<section id="pay">
+  <div class="wrap">
+    <h2 class="rv">Grab your pass</h2>
+    <p class="lead rv">Pick your arena, pay on the secure form and your spot is booked.</p>
+    <div class="passes rv">
+      <article class="pass" data-tilt>
+        <small>Arena 01</small><h3>Funding Arena</h3>
+        <p>Pitch your venture to investors and negotiate real funding.</p>
+        <span class="fee">Fee: ₹850</span>
+        <a class="btn pay" href="https://amity.edu/EventsPg/jaipur/JAIPURIDEATHON2026" target="_blank" rel="noopener">Pay and register</a>
+      </article>
+      <article class="pass" data-tilt>
+        <small>Arena 02</small><h3>Idea Pitching</h3>
+        <p>Turn a spark into a pitch and win over the judging panel.</p>
+        <span class="fee">Fee: ₹600</span>
+        <a class="btn pay" href="https://amity.edu/EventsPg/jaipur/JAIPURIDEATHON2026" target="_blank" rel="noopener">Pay and register</a>
+      </article>
+      <article class="pass" data-tilt>
+        <small>Arena 03</small><h3>Startup Bazaar</h3>
+        <p>Book a stall, show your product and meet the crowd.</p>
+        <span class="fee">Fee: ₹2250</span>
+        <a class="btn pay" href="https://amity.edu/EventsPg/jaipur/JAIPURIDEATHON2026" target="_blank" rel="noopener">Pay and register</a>
+      </article>
+      <article class="pass" data-tilt>
+        <small>Arena 04</small><h3>Brand Wars</h3>
+        <p>Launch a campaign that wins an audience.</p>
+        <span class="fee">Fee: ₹500</span>
+        <a class="btn pay" href="https://amity.edu/EventsPg/jaipur/JAIPURIDEATHON2026" target="_blank" rel="noopener">Pay and register</a>
+      </article>
+      <article class="pass" data-tilt>
+        <small>Arena 05</small><h3>Game It On</h3>
+        <p>Think fast, play smart and win big in rounds of strategy and teamwork.</p>
+        <span class="fee">Fee: ₹500</span>
+        <a class="btn pay" href="https://amity.edu/EventsPg/jaipur/JAIPURIDEATHON2026" target="_blank" rel="noopener">Pay and register</a>
+      </article>
+      <article class="pass stay" data-tilt>
+        <small>Coming from out of town?</small><h3>Accommodation</h3>
+        <p>Book a place to stay for both days and focus only on your pitch.</p>
+        <span class="fee"></span>
+        <a class="btn pay" href="https://amity.edu/EventsPg/jaipur/JAIPURIDEATHON2026/Accomodation.aspx" target="_blank" rel="noopener">Book accommodation</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="rewards"><div class="wrap">
+<h2 class="rv">What you walk away with</h2>
+<div class="perks rv">
+<div><b>Investment deals</b><span>Pitch live to investors and close real funding.</span></div>
+<div><b>Prizes worth lakhs</b><span>Valuable gifts and cash for the winners.</span></div>
+<div><b>Certificates for all</b><span>Every participant is recognised.</span></div>
+<div><b>6 months of co-working</b><span>A seat at Amity Innovation Incubator, Jaipur.</span></div>
+<div><b>6 months of mentorship</b><span>Guidance from experienced industry experts.</span></div>
+<div><b>Your next co-founder</b><span>Meet entrepreneurs who think like you.</span></div>
+</div></div></section>
+
+<!-- ============ PHOTO WALL ============
+     The 8 photos are already added: photo1.jpg ... photo8.jpg
+     To change a photo, replace the file with one of the same name.
+     To change a caption, edit PHOTO_CAPTIONS in script.js. -->
+<section id="gal" class="alt">
+  <div class="wrap">
+    <h2 class="rv">Moments from the ideathon floor</h2>
+    <p class="lead rv">Pitches, prototypes, handshakes and plenty of chaos from past editions.</p>
+    <div class="wall" id="wall"></div>
+  </div>
+</section>
+<!-- ============ ORGANISED BY (logos) ============
+     Logo files are in this same folder. Replace a file (same name) to change a logo. -->
+<section id="org">
+  <div class="wrap">
+    <h2 class="rv">Organised by</h2>
+    <p class="lead rv">E-Cell AUR, Amity University Rajasthan, supported by the Institution's Innovation Council (Ministry of Education Initiative).</p>
+    <div class="orgs rv">
+      <figure class="org" data-tilt><img src="logo-amity.jpg" alt="Amity University Rajasthan"></figure>
+      <figure class="org" data-tilt><img src="logo-cubes.jpg" alt="Ideathon 8.0 organiser logo"></figure>
+      <figure class="org" data-tilt><img src="logo-iic.jpg" alt="Institution's Innovation Council, Ministry of Education Initiative"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="spn" hidden><div class="wrap"><h2>Our previous sponsors</h2><div class="gal" id="spg"></div></div></section>
+
+<section id="team" class="alt"><div class="wrap">
+<h2 class="rv">The people behind 8.0</h2>
+<div id="people"></div>
+
+</div></section>
+
+<section id="faq" class="alt"><div class="wrap"><h2 class="rv">Questions, answered</h2>
+<details><summary>Do I need a finished idea?</summary><p class="lead">No. Come with a full plan or only a spark. You will find teammates, mentors and feedback on site.</p></details>
+<details><summary>Who can take part?</summary><p class="lead">Students, entrepreneurs, scientists and anyone with an idea, from any background.</p></details>
+<details><summary>What do participants get?</summary><p class="lead">Certificates for everyone, prizes worth lakhs and a chance at investment deals. Winners can also earn 6 months of co-working at Amity Innovation Incubator, Jaipur, and 6 months of mentorship.</p></details>
+<details><summary>How do I register?</summary><p class="lead">Press Register on this page, or call any organiser listed under Contact.</p></details>
+</div></section>
+<section id="join" class="end"><div class="wrap">
+<h2 class="rv">Your idea has a date now</h2>
+<p class="lead rv">Pitch it. Prove it. Fund it. Reach the organisers to register your team or your startup stall.</p>
+<div class="contact">
+<a href="tel:+919269615222">Yuvraj Dhanjani: +91 92696 15222</a>
+<a href="tel:+916367931525">Khushi Vishnoi: +91 63679 31525</a>
+<a href="tel:+919660267651">Medha Saraswat: +91 96602 67651</a>
+<a href="mailto:ecellaurjpr@gmail.com">ecellaurjpr@gmail.com</a></div>
+<a class="btn" data-reg href="#join">Register now</a>
+</div></section>
+<a class="sticky btn" data-reg href="#join">Register for Ideathon 8.0</a>
+<footer>Organised by E-Cell, Amity University Rajasthan, SP-1 Kant Kalwar, NH11C, RIICO Industrial Area, Jaipur 303002. Supported by Institution's Innovation Council (Ministry of Education Initiative).<br>This webpage was created by the Technical Team of E-Cell AUR, by Hardik Jain.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
